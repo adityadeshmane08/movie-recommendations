@@ -1,0 +1,6 @@
+Records: 600
+TF-IDF shape: (600, 731)
+Genre precision@5 (random): 0.086
+Genre precision@5 (overview only): 0.463
+Genre precision@5 (overview + genres): 0.766
+Note: the last model uses genres as input, so its score is optimistic.
